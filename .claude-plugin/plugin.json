@@ -1,0 +1,31 @@
+{
+  "name": "ads-reporting-optimization-skills",
+  "displayName": "Ads Reporting & Optimization - Automations.app",
+  "version": "1.0.0",
+  "description": "18 read-only skills for cross-channel ads reporting, KPI normalization, pacing, creative and conversion diagnosis, attribution, and optimization recommendations.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/ads-reporting-optimization-skills",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "ads reporting",
+    "ads optimization",
+    "cross-channel reporting",
+    "paid media",
+    "PPC",
+    "conversion tracking",
+    "attribution",
+    "ROAS",
+    "budget pacing",
+    "Claude skills",
+    "campaign reporting",
+    "creative analytics",
+    "media buying",
+    "ad performance",
+    "marketing analytics"
+  ]
+}
